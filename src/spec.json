@@ -1,0 +1,323 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici, con andamento, confronti e segnalazioni di efficienza basati su dati inventati.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Panoramica dei consumi e delle emissioni degli edifici nel periodo selezionato.",
+      "metrics": [
+        {
+          "label": "Consumo totale",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione mensile",
+          "value": "−6,8%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Consumo medio",
+          "value": "2.303 kWh"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "01/04/2025",
+          "2.480",
+          "−4,2%",
+          "In linea"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "01/04/2025",
+          "3.120",
+          "−8,1%",
+          "In calo"
+        ],
+        [
+          "Biblioteca Nubi",
+          "Cultura",
+          "01/04/2025",
+          "1.460",
+          "−2,6%",
+          "In linea"
+        ],
+        [
+          "Centro Ardesia",
+          "Servizi",
+          "01/04/2025",
+          "2.050",
+          "+3,4%",
+          "Da verificare"
+        ],
+        [
+          "Archivio Brina",
+          "Uffici",
+          "01/04/2025",
+          "1.780",
+          "−5,0%",
+          "In linea"
+        ],
+        [
+          "Palestra Riva",
+          "Sport",
+          "01/04/2025",
+          "2.760",
+          "−9,3%",
+          "In calo"
+        ],
+        [
+          "Sala Quarzo",
+          "Cultura",
+          "01/04/2025",
+          "1.350",
+          "−1,8%",
+          "In linea"
+        ],
+        [
+          "Deposito Selce",
+          "Servizi",
+          "01/04/2025",
+          "3.420",
+          "−7,2%",
+          "In calo"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione",
+        "Esito"
+      ]
+    },
+    {
+      "id": "serie-storiche",
+      "title": "Serie storiche",
+      "description": "Confronto dei consumi mensili per edificio per individuare andamento e stagionalità.",
+      "metrics": [
+        {
+          "label": "Mesi disponibili",
+          "value": "6"
+        },
+        {
+          "label": "Consumo nel periodo",
+          "value": "112.760 kWh"
+        },
+        {
+          "label": "Mesi in calo",
+          "value": "5"
+        },
+        {
+          "label": "Edifici in linea",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "01/11/2024",
+          "2.940",
+          "+2,1%",
+          "Da verificare"
+        ],
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "01/12/2024",
+          "2.870",
+          "−2,4%",
+          "In linea"
+        ],
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "01/01/2025",
+          "2.760",
+          "−3,8%",
+          "In calo"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "01/11/2024",
+          "3.860",
+          "+1,5%",
+          "Da verificare"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "01/12/2024",
+          "3.510",
+          "−9,1%",
+          "In calo"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "01/01/2025",
+          "3.380",
+          "−3,7%",
+          "In calo"
+        ],
+        [
+          "Biblioteca Nubi",
+          "Cultura",
+          "01/11/2024",
+          "1.690",
+          "−1,2%",
+          "In linea"
+        ],
+        [
+          "Biblioteca Nubi",
+          "Cultura",
+          "01/12/2024",
+          "1.580",
+          "−6,5%",
+          "In calo"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione",
+        "Esito"
+      ]
+    },
+    {
+      "id": "verifiche-edifici",
+      "title": "Verifiche edifici",
+      "description": "Edifici con indicatori di consumo da approfondire e controlli energetici programmati.",
+      "metrics": [
+        {
+          "label": "Da verificare",
+          "value": "2"
+        },
+        {
+          "label": "Controlli pianificati",
+          "value": "3"
+        },
+        {
+          "label": "Interventi completati",
+          "value": "4"
+        },
+        {
+          "label": "Consumo interessato",
+          "value": "7.230 kWh"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Centro Ardesia",
+          "Servizi",
+          "01/04/2025",
+          "2.050",
+          "+3,4%",
+          "Da verificare"
+        ],
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "01/03/2025",
+          "2.590",
+          "−2,0%",
+          "In linea"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "01/03/2025",
+          "3.395",
+          "−6,5%",
+          "In calo"
+        ],
+        [
+          "Biblioteca Nubi",
+          "Cultura",
+          "01/03/2025",
+          "1.499",
+          "−3,0%",
+          "In linea"
+        ],
+        [
+          "Archivio Brina",
+          "Uffici",
+          "01/03/2025",
+          "1.874",
+          "−4,3%",
+          "In linea"
+        ],
+        [
+          "Palestra Riva",
+          "Sport",
+          "01/03/2025",
+          "3.043",
+          "−5,7%",
+          "In calo"
+        ],
+        [
+          "Sala Quarzo",
+          "Cultura",
+          "01/03/2025",
+          "1.375",
+          "−2,2%",
+          "In linea"
+        ],
+        [
+          "Deposito Selce",
+          "Servizi",
+          "01/03/2025",
+          "3.685",
+          "−8,0%",
+          "In calo"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
